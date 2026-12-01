@@ -9,7 +9,7 @@
     "dev": "turbo run dev"
   },
   "devDependencies": {
-    "@types/node": "^24.19.2",
+    "@types/node": "^26.6.11",
     "prettier": "^3.9.10",
     "tailwindcss": "^4.3.3",
     "tsx": "^4.23.15",
@@ -20,6 +20,6 @@
   },
   "packageManager": "pnpm@12.14.0",
   "volta": {
-    "node": "24.22.1"
+    "node": "26.13.1"
   }
 }
