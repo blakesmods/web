@@ -1,9 +1,7 @@
 FROM node:26
 
 # PNPM setup
-ENV PNPM_HOME="/pnpm"
-ENV PATH="$PNPM_HOME:$PATH"
-RUN corepack enable
+RUN npm i -g pnpm
 
 # Set working directory
 WORKDIR /srv/app
@@ -27,4 +25,4 @@ WORKDIR ./apps/api
 RUN pnpm build
 
 # Start application
-CMD pnpm start
+CMD ["pnpm", "start"]
