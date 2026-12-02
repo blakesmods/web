@@ -10,15 +10,15 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
-    "prettier": "^3.9.10",
-    "tailwindcss": "^4.3.3",
+    "prettier": "^3.10.1",
+    "tailwindcss": "^4.3.5",
     "tsx": "^4.23.15",
-    "turbo": "^2.11.10",
+    "turbo": "^2.11.13",
     "typescript": "^7.0.2",
     "wait-on": "^9.5.1",
-    "wrangler": "^4.151.3"
+    "wrangler": "^4.169.0"
   },
-  "packageManager": "pnpm@12.14.0",
+  "packageManager": "pnpm@12.24.0",
   "volta": {
     "node": "26.13.1"
   }

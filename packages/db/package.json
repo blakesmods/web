@@ -8,11 +8,11 @@
     "seed": "tsx ./src/seed/index.ts"
   },
   "dependencies": {
-    "bson": "^7.3.3"
+    "bson": "^7.3.4"
   },
   "devDependencies": {
     "@faker-js/faker": "^10.6.0",
     "dayjs": "^1.11.23",
-    "mongodb": "^7.7.0"
+    "mongodb": "^7.9.1"
   }
 }
