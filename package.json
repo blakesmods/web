@@ -9,17 +9,17 @@
     "dev": "turbo run dev"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
-    "prettier": "^3.10.1",
+    "@types/node": "^26.6.12",
+    "prettier": "^3.10.3",
     "tailwindcss": "^4.3.5",
-    "tsx": "^4.23.15",
-    "turbo": "^2.11.13",
-    "typescript": "^7.0.2",
+    "tsx": "^4.23.16",
+    "turbo": "^2.11.17",
+    "typescript": "^7.1.2",
     "wait-on": "^9.5.1",
-    "wrangler": "^4.169.0"
+    "wrangler": "^4.177.0"
   },
-  "packageManager": "pnpm@12.24.0",
+  "packageManager": "pnpm@12.30.1",
   "volta": {
-    "node": "26.13.1"
+    "node": "26.15.1"
   }
 }
