@@ -15,7 +15,7 @@
     "@fastify/cors": "^11.4.3",
     "@fastify/mongodb": "^10.0.2",
     "@sentry/node": "^11.29.0",
-    "bson": "^7.4.0",
+    "bson": "^8.0.0",
     "cacheable": "^2.6.0",
     "dayjs": "^1.11.23",
     "dotenv": "^18.0.10",
